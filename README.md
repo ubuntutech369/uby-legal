@@ -2,4 +2,4 @@
 
 Public legal pages for the Uby app, served via GitHub Pages.
 
-- [Privacy Policy](./privacy.html) — `https://lauramdelarosa.github.io/uby-legal/privacy.html`
+- [Privacy Policy](./privacy.html) — `https://ubuntutech369.github.io/uby-legal/privacy.html`
